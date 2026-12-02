@@ -1,0 +1,18 @@
+{
+  "name": "music21",
+  "version": "1.0.0",
+  "title": "مكتبة music21 للغة APL",
+  "description": "تحليل الموسيقى. كلمات عربية للغة APL تلف حزمة music21.",
+  "entry": "music21_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "music21"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "music21"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-music21"
+}
